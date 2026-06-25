@@ -32,6 +32,10 @@ Random Forest Classifier
 6. Prediction
 7. Performance Evaluation
 
+## Feature Importance
+
+![Feature Importance](feature_importance.png)
+
 ## Results
 
 * Accuracy: 78.54%
