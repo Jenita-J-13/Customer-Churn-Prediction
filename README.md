@@ -32,9 +32,15 @@ Random Forest Classifier
 6. Prediction
 7. Performance Evaluation
 
-## Feature Importance
+## Visualizations
+
+### Feature Importance
 
 ![Feature Importance](feature_importance.png)
+
+### Customer Churn Distribution
+
+![Customer Churn Distribution](churn_distribution.png)
 
 ## Results
 
